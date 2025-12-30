@@ -12,7 +12,7 @@ const StudentSlideshow = ({ images }) => {
   useEffect(() => {
     const timer = setInterval(
       () => setIndex((i) => (i + 1) % images.length),
-      4500
+      4000
     );
     return () => clearInterval(timer);
   }, [images.length]);
@@ -97,6 +97,9 @@ const StudentGalleryPage = () => {
         </div>
       </section>
 
+    <h2 className="text-center text-orange-700 text-4xl font-bold text-blue-700 mb-8">
+      Photo Gallery
+    </h2>
       {/* Thumbnails */}
       <section className="max-w-6xl mx-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 mt-20">
         {images.map((img, i) => (
