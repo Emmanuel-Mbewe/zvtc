@@ -4,24 +4,24 @@ import React from "react";
 
 const newsArticles = [
   {
-    title: "ZVTC Graduates Complete Electrical Installation Program",
-    date: "2025-10-19",
-    description:
-      "Trainees from the Electrical Installation program successfully completed their training, demonstrating practical competence and industry readiness.",
-    link: "#",
-  },
-  {
-    title: "ZVTC Launches New Automotive Training Workshop",
+    title: "Dreams Secondary School Opens New Science Lab",
     date: "2025-07-14",
     description:
-      "Zomba Vocational Training Centre has officially opened a modern automobile mechanics workshop to enhance hands-on training for trainees.",
+      "Our new state-of-the-art science lab was officially inaugurated last week, providing students with hands-on experience and advanced learning resources.",
     link: "#",
   },
   {
-    title: "ICT Trainees Host Practical Skills Exhibition",
+    title: "Mathematics Department Wins Regional Competition",
+    date: "2025-06-19",
+    description:
+      "Congratulations to our Mathematics team for winning the regional math olympiad, showcasing excellent problem-solving skills and teamwork.",
+    link: "#",
+  },
+  {
+    title: "ICT Club Hosts Annual Coding Hackathon",
     date: "2025-05-09",
     description:
-      "ICT trainees at ZVTC showcased their skills in software applications, networking, and digital literacy during a practical skills exhibition.",
+      "Our ICT Club hosted its annual hackathon, where students competed in coding challenges, innovation, and teamwork.",
     link: "#",
   },
 ];
@@ -30,12 +30,9 @@ const News = () => {
   return (
     <div className="min-h-screen bg-gray-100 pt-32 px-4 sm:px-6 lg:px-8">
       <section className="max-w-5xl mx-auto">
-        <h1 className="text-orange-700 text-4xl font-bold text-blue-700 mb-8">
-          Latest News & Updates
-        </h1>
+        <h1 className="text-4xl font-bold text-orange-600 mb-8">Latest News</h1>
         <p className="text-lg text-gray-700 mb-10">
-          Stay informed about the latest news, events, and developments at
-          Zomba Vocational Training Centre (ZVTC).
+          Stay updated with the latest news and events happening at Dreams Secondary School.
         </p>
 
         <div className="space-y-8">
@@ -44,9 +41,7 @@ const News = () => {
               key={index}
               className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300"
             >
-              <h2 className="text-2xl font-semibold text-gray-800 mb-2">
-                {article.title}
-              </h2>
+              <h2 className="text-2xl font-semibold text-gray-800 mb-2">{article.title}</h2>
               <p className="text-sm text-gray-500 mb-4">
                 {new Intl.DateTimeFormat("en-GB", {
                   year: "numeric",
@@ -54,13 +49,8 @@ const News = () => {
                   day: "numeric",
                 }).format(new Date(article.date))}
               </p>
-              <p className="text-gray-700 mb-4">
-                {article.description}
-              </p>
-              <a
-                href={article.link}
-                className="text-blue-700 hover:underline font-medium"
-              >
+              <p className="text-gray-700 mb-4">{article.description}</p>
+              <a href={article.link} className="text-orange-600 hover:underline">
                 Read More
               </a>
             </article>
